@@ -115,7 +115,9 @@ This practical involved implementing Kruskal’s Algorithm using a greedy approa
 • Time Complexity: \(\mathcal{O}(E \log E)\) or \(\mathcal{O}(E \log V)\) due to the initial edge sorting boundary.
 • Space Complexity: \(\mathcal{O}(V + E)\) to allocate memory tracks for tracking edge arrays and disjoint tree ranks, where \(V\) represents vertices and \(E\) represents edges.
 
-Conclusion
+Conclusion:
+
+This experiment successfully demonstrated the application of Kruskal’s greedy strategy over alternative matrix-scanning procedures, showcasing how complex network routing operations can be resolved without exhaustive exponential scanning. By utilizing a optimized Disjoint Set architecture with path compression, the program avoids cyclic deadlocks efficiently, reducing component lookups to near-constant inverse Ackermann time complexity ((\mathcal{O}(\alpha(V)))). This practical provided valuable insights into structural edge array manipulation, dynamic component partitioning systems, quick-sort partitioning implementations, and cycle validation rules within graph-theory architectures.
 
 PRACTICAL-11
 
